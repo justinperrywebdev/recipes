@@ -1,2 +1,4 @@
 # recipes
-A simple HTML and Git project to solidify foundational knowledge.
+A simple recipe page
+
+To display structural knowledge in HTML and Git's clone, commit, push functionality.
